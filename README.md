@@ -1,2 +1,2 @@
 # IOT_SECURITY
-IoT Security Model using Machine Learning – Developed a machine learning-based IoT security system using the MQTT dataset to classify network traffic and detect suspicious activities with high accuracy.
+This project implements an IoT Intrusion Detection System (IDS) using the MQTT dataset and Random Forest Classifier to identify malicious network traffic. The project includes data preprocessing, feature engineering, model training, evaluation, visualization, AES encryption, and MQTT message publishing for secure IoT communication.
